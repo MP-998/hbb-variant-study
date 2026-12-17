@@ -23,6 +23,21 @@ deoxyhemoglobin S molecules associate.
 
 ![Phe85 in chain B, a residue of the pocket that contacts Val6](phe85-chain-b.png)
 
+## Measuring the contact with Python
+
+I used Biopython to read the `2HBS.cif` structure and compared
+all 21 pairs of side-chain atoms between Val6 in chain H and
+Phe85 in chain B. The closest pair was **Val6 CG2 and Phe85 CE1**,
+at **3.95 Å** in this structure.
+
+To repeat the measurement, download `2HBS.cif` from RCSB PDB and
+place it next to `measure_contact.py`. From that folder, run:
+
+```bash
+python -m pip install biopython==1.89
+python measure_contact.py
+```
+
 ## Sources
 
 - [ClinVar variant record](https://www.ncbi.nlm.nih.gov/clinvar/variation/VCV000015333.7/)
